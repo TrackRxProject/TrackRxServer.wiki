@@ -5,12 +5,12 @@ The TrackRx system relies on a REST API for handling requests from desktop and m
 | HTTP Method | URI | Client | Description |
 | ----------- | --- | -------| ----------- |
 | GET | /prescription/\<uuid\>/interval | Bottle | The time interval for this prescription, returned in as hh.mm |
-| POST | /prescription/\<uuid\>/adherence | Bottle | Send a bitvector representing medication history |
+| POST | /adherence/\<uuid\> | Bottle | Send a bitvector representing medication history |
 | PUT | /prescription/\<uuid\>/activate | Bottle | Activate a registered bottle |
-| GET | /prescription/\<uuid\>/adherence | Mobile | Medication adherence history for patient |
-| GET | /prescription/\<uuid\>/info | Mobile | Metadata about the current prescription (dosage, etc.) |
+| GET | /adherence/\<uuid\> | Mobile | Medication adherence history for patient |
+| GET | /info/\<uuid\> | Mobile | Metadata about the current prescription (dosage, etc.) |
 | GET | /prescription/\<uuid\>/activate | Mobile | If this prescription has been activated or not |
-| PUT | /prescription/\<uuid\>/info | Desktop | Pharmacist has entered a new prescription |
+| PUT | /info/\<uuid\> | Desktop | Pharmacist has entered a new prescription |
 
 ### Non-RESTful Considerations
 Mobile app must be notified if the medication schedule changes.
