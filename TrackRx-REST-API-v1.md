@@ -5,7 +5,7 @@ The TrackRx system relies on a REST API for handling requests from desktop and m
 | HTTP Method | URI | Client | Response Type | Description |
 | ----------- | --- | -------| ------------- | ----------- |
 | GET | /prescription/\<uuid\>/interval | Bottle | Text | The time interval for this prescription, returned in as hh.mm |
-| POST | /adherence/\<uuid\> | Bottle | Text | Send a bitvector representing medication history |
+| PUT | /adherence/\<uuid\> | Bottle | Text | Send a bitvector representing medication history |
 | POST | /prescription/\<uuid\>/activate | Bottle | Text | Activate a registered bottle |
 | GET | /adherence/\<uuid\> | Mobile | JSON | Medication adherence history for patient |
 | GET | /info/\<uuid\> | Mobile | JSON | Metadata about the current prescription (dosage, etc.) |
