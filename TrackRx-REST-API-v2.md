@@ -11,6 +11,9 @@ The TrackRx system relies on a REST API for handling requests from desktop and m
 | GET | /info/\<uuid\> | Mobile | JSON | Metadata about the current prescription (dosage, etc.) |
 | GET | /prescription/\<uuid\>/activate | Mobile | JSON | If this prescription has been activated or not |
 | PUT | /info/\<uuid\> | Desktop | JSON | Pharmacist has entered a new prescription |
+| PUT | /auth/<uuid> | Phone | When a user authenticates the prescription with a keypad on mobile app |
+| GET | /auth/<uuid> | Bottle | Checks if user has authenticated on their phone |
+
 
 ### Non-RESTful Considerations
 Mobile app must be notified if the medication schedule changes.
